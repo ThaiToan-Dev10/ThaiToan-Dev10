@@ -27,7 +27,7 @@
 - 🔭 I’m currently working on **Full-Stack Web & Desktop Apps**
 - 🌱 I’m currently learning **ASP.NET MVC, PHP Laravel, C# WPF & AI**
 - 💬 Ask me about **C#, Python, Web Development, Algorithms**
-- 📫 How to reach me: **[Email của bạn]**
+- 📫 How to reach me: phant10092006@gmail.com
 - ⚡ Fun fact: **Code, gym, soccer & matcha latte ☕**
 
 <br clear="both"/>
