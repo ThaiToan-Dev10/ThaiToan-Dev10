@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 36" width="100%" role="img" aria-label="divider">
+  <defs>
+    <linearGradient id="l" x1="0" x2="1">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0.8"/>
+    </linearGradient>
+    <linearGradient id="r" x1="0" x2="1">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .pulse { animation: pulse 2.2s ease-in-out infinite; }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.3; } }
+  </style>
+  <rect x="40" y="17" width="500" height="2" rx="1" fill="url(#l)"/>
+  <rect x="660" y="17" width="500" height="2" rx="1" fill="url(#r)"/>
+  <rect x="550" y="6" width="100" height="24" rx="12" fill="#0f172a" stroke="#334155" stroke-width="1.2"/>
+  <circle class="pulse" cx="568" cy="18" r="3.5" fill="#10b981"/>
+  <text x="608" y="23" text-anchor="middle" font-family="Consolas, Menlo, monospace" font-size="13" font-weight="700" fill="#38bdf8">&lt;/&gt;</text>
+  <circle cx="632" cy="18" r="3.5" fill="#38bdf8" opacity="0.8"/>
+</svg>
