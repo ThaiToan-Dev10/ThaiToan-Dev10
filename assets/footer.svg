@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 60" width="100%" role="img" aria-label="end of set">
+  <style>
+    .m { font-family: Consolas, 'SFMono-Regular', Menlo, monospace; }
+    .s { font-family: 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .pulse { animation: pulse 2.2s ease-in-out infinite; }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
+  </style>
+
+  <text x="600" y="36" text-anchor="middle" class="m" font-size="14" letter-spacing="3" fill="#5f5b52">— END OF SET · REST 60s · <tspan fill="#a3c76d">git push</tspan> —</text>
+
+</svg>

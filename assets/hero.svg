@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="100%" role="img" aria-label="Thái Toàn — Training Log">
+  <style>
+    .m { font-family: Consolas, 'SFMono-Regular', Menlo, monospace; }
+    .s { font-family: 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .pulse { animation: pulse 2.2s ease-in-out infinite; }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
+    .beat { stroke-dasharray: 1300; animation: draw 4.5s ease-in-out infinite; }
+    @keyframes draw { 0% { stroke-dashoffset: 1300; } 40%, 100% { stroke-dashoffset: 0; } }
+    .cycle { animation: cycle 8s infinite; }
+    @keyframes cycle {
+      0%, 22% { transform: translateY(0); }
+      25%, 47% { transform: translateY(38px); }
+      50%, 72% { transform: translateY(76px); }
+      75%, 97% { transform: translateY(114px); }
+      100% { transform: translateY(0); }
+    }
+  </style>
+
+  <defs>
+    <pattern id="ruled" width="1200" height="28" patternUnits="userSpaceOnUse">
+      <path d="M0 27.5H1200" stroke="#1c1c1c" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect x="1" y="1" width="1198" height="418" rx="18" fill="#161616" stroke="#262626" stroke-width="2"/>
+  <rect x="1" y="1" width="1198" height="418" rx="18" fill="url(#ruled)"/>
+  <path d="M92 2V418" stroke="#e0a458" stroke-opacity="0.28" stroke-width="2"/>
+
+  <text x="120" y="68" class="m" font-size="14" letter-spacing="4" fill="#8a8577">TRAINING LOG — VOL. 2026</text>
+  <circle class="pulse" cx="950" cy="63" r="5" fill="#a3c76d"/>
+  <text x="1080" y="68" text-anchor="end" class="m" font-size="14" letter-spacing="3" fill="#a3c76d">IN SESSION</text>
+
+  <text x="116" y="182" class="s" font-size="92" font-weight="900" letter-spacing="2" fill="#f2ede4">THÁI TOÀN</text>
+  <text x="122" y="230" class="s" font-size="24"><tspan fill="#a3c76d" font-weight="600">Software Engineering Student</tspan><tspan fill="#8a8577"> · building toward full-stack</tspan></text>
+
+  <rect x="864" y="104" width="236" height="182" rx="10" fill="#131313" stroke="#262626"/>
+  <text x="884" y="96" class="m" font-size="11" letter-spacing="3" fill="#5f5b52">DAILY ROUTINE</text>
+  <rect class="cycle" x="868" y="128" width="228" height="32" rx="6" fill="#a3c76d" fill-opacity="0.12"/>
+  <text x="884" y="150" class="m" font-size="18"><tspan fill="#a3c76d">01</tspan><tspan fill="#f2ede4" dx="14">CODE</tspan></text>
+  <text x="884" y="188" class="m" font-size="18"><tspan fill="#a3c76d">02</tspan><tspan fill="#f2ede4" dx="14">LIFT</tspan></text>
+  <text x="884" y="226" class="m" font-size="18"><tspan fill="#a3c76d">03</tspan><tspan fill="#f2ede4" dx="14">SIP MATCHA</tspan></text>
+  <text x="884" y="264" class="m" font-size="18"><tspan fill="#a3c76d">04</tspan><tspan fill="#f2ede4" dx="14">REPEAT ↺</tspan></text>
+
+  <path class="beat" d="M120 330 H430 l14 0 l10 -46 l12 82 l11 -64 l9 28 H690 l10 -30 l10 50 l10 -20 H1072"
+        fill="none" stroke="#a3c76d" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle class="pulse" cx="1080" cy="330" r="6" fill="#a3c76d"/>
+  <text x="120" y="384" class="m" font-size="12" letter-spacing="2" fill="#5f5b52">HEART RATE ≈ COMMITS / DAY</text>
+
+</svg>

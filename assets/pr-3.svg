@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 238" width="100%" role="img" aria-label="Figma to HTML">
+  <style>
+    .m { font-family: Consolas, 'SFMono-Regular', Menlo, monospace; }
+    .s { font-family: 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .pulse { animation: pulse 2.2s ease-in-out infinite; }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
+  </style>
+
+  <rect x="1" y="1" width="1198" height="236" rx="14" fill="#161616" stroke="#262626" stroke-width="2"/>
+  <rect x="1" y="24" width="4" height="190" rx="2" fill="#a3c76d"/>
+  <text x="44" y="46" class="m" font-size="13" letter-spacing="3" fill="#a3c76d">PERSONAL RECORD #03</text>
+  <text x="1156" y="46" text-anchor="end" class="m" font-size="13" fill="#8a8577">view repo →</text>
+  <text x="44" y="88" class="s" font-size="28" font-weight="800" fill="#f2ede4">Figma to HTML</text>
+  <text x="44" y="124" class="s" font-size="16" fill="#8a8577">60+ hands-on CSS lessons — selectors, box model, units, typography, backgrounds, positioning, Flexbox — finishing with a real Figma design</text>
+  <text x="44" y="148" class="s" font-size="16" fill="#8a8577">turned into a web page.</text>
+  <rect x="44" y="182" width="78" height="30" rx="15" fill="#1b1b1b" stroke="#2f2f2f"/>
+  <circle cx="59" cy="197" r="3.5" fill="#a3c76d"/>
+  <text x="70" y="202" class="m" font-size="14" fill="#f2ede4">HTML5</text>
+  <rect x="132.0" y="182" width="70" height="30" rx="15" fill="#1b1b1b" stroke="#2f2f2f"/>
+  <circle cx="147.0" cy="197" r="3.5" fill="#a3c76d"/>
+  <text x="158.0" y="202" class="m" font-size="14" fill="#f2ede4">CSS3</text>
+  <rect x="211.6" y="182" width="95" height="30" rx="15" fill="#1b1b1b" stroke="#2f2f2f"/>
+  <circle cx="226.6" cy="197" r="3.5" fill="#a3c76d"/>
+  <text x="237.6" y="202" class="m" font-size="14" fill="#f2ede4">Flexbox</text>
+  <rect x="316.4" y="182" width="78" height="30" rx="15" fill="#1b1b1b" stroke="#2f2f2f"/>
+  <circle cx="331.4" cy="197" r="3.5" fill="#a3c76d"/>
+  <text x="342.4" y="202" class="m" font-size="14" fill="#f2ede4">Figma</text>
+
+</svg>

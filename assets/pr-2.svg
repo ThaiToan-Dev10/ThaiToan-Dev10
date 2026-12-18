@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 238" width="100%" role="img" aria-label="DSA C++ Practice">
+  <style>
+    .m { font-family: Consolas, 'SFMono-Regular', Menlo, monospace; }
+    .s { font-family: 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .pulse { animation: pulse 2.2s ease-in-out infinite; }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: 0.25; } }
+  </style>
+
+  <rect x="1" y="1" width="1198" height="236" rx="14" fill="#161616" stroke="#262626" stroke-width="2"/>
+  <rect x="1" y="24" width="4" height="190" rx="2" fill="#a3c76d"/>
+  <text x="44" y="46" class="m" font-size="13" letter-spacing="3" fill="#a3c76d">PERSONAL RECORD #02</text>
+  <text x="1156" y="46" text-anchor="end" class="m" font-size="13" fill="#8a8577">view repo →</text>
+  <text x="44" y="88" class="s" font-size="28" font-weight="800" fill="#f2ede4">DSA C++ Practice</text>
+  <text x="44" y="124" class="s" font-size="16" fill="#8a8577">Daily data structures and algorithms training, organized by topic. Started with arrays: frequency counting, symmetric arrays, pair-sum</text>
+  <text x="44" y="148" class="s" font-size="16" fill="#8a8577">search and more.</text>
+  <rect x="44" y="182" width="61" height="30" rx="15" fill="#1b1b1b" stroke="#2f2f2f"/>
+  <circle cx="59" cy="197" r="3.5" fill="#a3c76d"/>
+  <text x="70" y="202" class="m" font-size="14" fill="#f2ede4">C++</text>
+  <rect x="115.2" y="182" width="120" height="30" rx="15" fill="#1b1b1b" stroke="#2f2f2f"/>
+  <circle cx="130.2" cy="197" r="3.5" fill="#a3c76d"/>
+  <text x="141.2" y="202" class="m" font-size="14" fill="#f2ede4">Algorithms</text>
+  <rect x="245.2" y="182" width="162" height="30" rx="15" fill="#1b1b1b" stroke="#2f2f2f"/>
+  <circle cx="260.2" cy="197" r="3.5" fill="#a3c76d"/>
+  <text x="271.2" y="202" class="m" font-size="14" fill="#f2ede4">Problem Solving</text>
+
+</svg>
